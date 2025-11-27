@@ -1,0 +1,88 @@
+﻿2025-11-27 22:55:12 - Starting intelligent search for: Microsoft Office 365
+2025-11-27 22:55:12 - Trying strategy: Exact Match with query: Microsoft Office 365
+2025-11-27 22:55:13 - Trying strategy: Without Version with query: Microsoft Office 365
+2025-11-27 22:55:13 - Trying strategy: Without Parentheses with query: Microsoft Office 365
+2025-11-27 22:55:14 - Trying strategy: Hyphen to Space with query: Microsoft Office 365
+2025-11-27 22:55:14 - Trying strategy: First Two Words with query: Microsoft Office
+2025-11-27 22:55:17 - Trying strategy: First Word with query: Microsoft
+2025-11-27 22:55:20 - Found via First Word: Alex313031.Codium
+2025-11-27 22:55:20 - Starting intelligent search for: Google Chrome 119.0.6045.160
+2025-11-27 22:55:20 - Found in known apps database: Google.Chrome
+2025-11-27 22:55:21 - Starting intelligent search for: Mozilla Firefox
+2025-11-27 22:55:21 - Found in known apps database: Mozilla.Firefox
+2025-11-27 22:55:23 - Starting intelligent search for: 7-Zip 23.01
+2025-11-27 22:55:23 - Found in known apps database: 7zip.7zip
+2025-11-27 22:55:24 - Starting intelligent search for: VLC Media Player 3.0.18
+2025-11-27 22:55:24 - Found in known apps database: VideoLAN.VLC
+2025-11-27 22:55:26 - Starting intelligent search for: Notepad++
+2025-11-27 22:55:26 - Found in known apps database: Notepad++.Notepad++
+2025-11-27 22:55:28 - Starting intelligent search for: WinRAR 6.24
+2025-11-27 22:55:28 - Found in known apps database: RARLab.WinRAR
+2025-11-27 22:55:30 - Starting intelligent search for: Java Runtime Environment 8 Update 391
+2025-11-27 22:55:30 - Trying strategy: Exact Match with query: Java Runtime Environment 8 Update 391
+2025-11-27 22:55:31 - Trying strategy: Without Version with query: Java Runtime Environment 8 Update 391
+2025-11-27 22:55:32 - Trying strategy: Without Parentheses with query: Java Runtime Environment 8 Update 391
+2025-11-27 22:55:32 - Trying strategy: Hyphen to Space with query: Java Runtime Environment 8 Update 391
+2025-11-27 22:55:33 - Trying strategy: First Two Words with query: Java Runtime
+2025-11-27 22:55:35 - Trying strategy: First Word with query: Java
+2025-11-27 22:55:38 - Found via First Word: AdoptOpenJDK.OpenJDK.16
+2025-11-27 22:55:38 - Starting intelligent search for: Python 3.11.6
+2025-11-27 22:55:38 - Found in known apps database: Python.Python.3.12
+2025-11-27 22:55:40 - Starting intelligent search for: Visual Studio Code 1.84.2
+2025-11-27 22:55:40 - Found in known apps database: Microsoft.VisualStudioCode
+2025-11-27 22:55:41 - Starting intelligent search for: Slack 4.35.126
+2025-11-27 22:55:41 - Found in known apps database: SlackTechnologies.Slack
+2025-11-27 22:55:43 - Starting intelligent search for: Zoom Client 5.16.5
+2025-11-27 22:55:43 - Found in known apps database: Zoom.Zoom
+2025-11-27 22:55:46 - Starting intelligent search for: Microsoft Teams
+2025-11-27 22:55:46 - Found in known apps database: Microsoft.Teams
+2025-11-27 22:55:47 - Starting intelligent search for: Spotify 1.2.25.1011
+2025-11-27 22:55:47 - Found in known apps database: Spotify.Spotify
+2025-11-27 22:55:49 - Starting intelligent search for: Discord 1.0.9021
+2025-11-27 22:55:49 - Found in known apps database: Discord.Discord
+2025-11-27 22:55:50 - Starting intelligent search for: Adobe Photoshop 2024
+2025-11-27 22:55:50 - Trying strategy: Exact Match with query: Adobe Photoshop 2024
+2025-11-27 22:55:51 - Trying strategy: Without Version with query: Adobe Photoshop 2024
+2025-11-27 22:55:52 - Trying strategy: Without Parentheses with query: Adobe Photoshop 2024
+2025-11-27 22:55:53 - Trying strategy: Hyphen to Space with query: Adobe Photoshop 2024
+2025-11-27 22:55:53 - Trying strategy: First Two Words with query: Adobe Photoshop
+2025-11-27 22:55:56 - Trying strategy: First Word with query: Adobe
+2025-11-27 22:55:59 - Found via First Word: 25.001.20937
+2025-11-27 22:55:59 - Starting intelligent search for: AutoCAD 2024
+2025-11-27 22:55:59 - Trying strategy: Exact Match with query: AutoCAD 2024
+2025-11-27 22:56:00 - Trying strategy: Without Version with query: AutoCAD 2024
+2025-11-27 22:56:01 - Trying strategy: Without Parentheses with query: AutoCAD 2024
+2025-11-27 22:56:01 - Trying strategy: Hyphen to Space with query: AutoCAD 2024
+2025-11-27 22:56:02 - Trying strategy: First Two Words with query: AutoCAD 2024
+2025-11-27 22:56:03 - Trying strategy: First Word with query: AutoCAD
+2025-11-27 22:56:08 - Found via First Word: Kubus.BCFManager.AutoCAD.2025
+2025-11-27 22:56:09 - Starting intelligent search for: Skype 8.107.0.215
+2025-11-27 22:56:09 - Trying strategy: Exact Match with query: Skype 8.107.0.215
+2025-11-27 22:56:10 - Trying strategy: Without Version with query: Skype
+2025-11-27 22:56:11 - Trying strategy: Without Parentheses with query: Skype 8.107.0.215
+2025-11-27 22:56:11 - Trying strategy: Hyphen to Space with query: Skype 8.107.0.215
+2025-11-27 22:56:12 - Trying strategy: First Two Words with query: Skype 8.107.0.215
+2025-11-27 22:56:13 - Trying strategy: First Word with query: Skype
+2025-11-27 22:56:15 - Found via First Word: CeruleanStudios.Trillian
+2025-11-27 22:56:16 - Starting intelligent search for: Dropbox
+2025-11-27 22:56:16 - Found in known apps database: Dropbox.Dropbox
+2025-11-27 22:56:17 - Starting intelligent search for: OneDrive
+2025-11-27 22:56:17 - Found in known apps database: Microsoft.OneDrive
+2025-11-27 22:56:19 - Starting intelligent search for: Git 2.42.0
+2025-11-27 22:56:19 - Found in known apps database: Git.Git
+2025-11-27 22:56:21 - Starting intelligent search for: Node.js 20.9.0
+2025-11-27 22:56:21 - Found in known apps database: OpenJS.NodeJS
+2025-11-27 22:56:23 - Starting intelligent search for: Docker Desktop 4.25.1
+2025-11-27 22:56:23 - Found in known apps database: Docker.DockerDesktop
+2025-11-27 22:56:24 - Starting intelligent search for: VirtualBox 7.0.12
+2025-11-27 22:56:24 - Found in known apps database: Oracle.VirtualBox
+2025-11-27 22:56:26 - Starting intelligent search for: VMware Workstation Pro 17.5
+2025-11-27 22:56:26 - Trying strategy: Exact Match with query: VMware Workstation Pro 17.5
+2025-11-27 22:56:27 - Trying strategy: Without Version with query: VMware Workstation Pro
+2025-11-27 22:56:28 - Trying strategy: Without Parentheses with query: VMware Workstation Pro 17.5
+2025-11-27 22:56:29 - Trying strategy: Hyphen to Space with query: VMware Workstation Pro 17.5
+2025-11-27 22:56:30 - Trying strategy: First Two Words with query: VMware Workstation
+2025-11-27 22:56:32 - Trying strategy: First Word with query: VMware
+2025-11-27 22:56:34 - Found via First Word: DiskInternals.VMFSRecovery
+2025-11-27 22:56:34 - Starting intelligent search for: TeamViewer 15.47.3
+2025-11-27 22:56:34 - Found in known apps database: TeamViewer.TeamViewer

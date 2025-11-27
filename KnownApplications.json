@@ -1,0 +1,267 @@
+[
+    {
+        "ApplicationName": "7-Zip",
+        "WingetID": "7zip.7zip",
+        "Aliases": ["7zip", "7 zip", "sevenzip"]
+    },
+    {
+        "ApplicationName": "VLC Media Player",
+        "WingetID": "VideoLAN.VLC",
+        "Aliases": ["VLC", "VLC Player"]
+    },
+    {
+        "ApplicationName": "Google Chrome",
+        "WingetID": "Google.Chrome",
+        "Aliases": ["Chrome"]
+    },
+    {
+        "ApplicationName": "Mozilla Firefox",
+        "WingetID": "Mozilla.Firefox",
+        "Aliases": ["Firefox"]
+    },
+    {
+        "ApplicationName": "Adobe Acrobat Reader",
+        "WingetID": "Adobe.Acrobat.Reader.64-bit",
+        "Aliases": ["Adobe Reader", "Acrobat Reader", "Adobe Acrobat Reader DC"]
+    },
+    {
+        "ApplicationName": "Microsoft Edge",
+        "WingetID": "Microsoft.Edge",
+        "Aliases": ["Edge"]
+    },
+    {
+        "ApplicationName": "Notepad++",
+        "WingetID": "Notepad++.Notepad++",
+        "Aliases": ["Notepad Plus Plus", "Notepadplusplus"]
+    },
+    {
+        "ApplicationName": "Visual Studio Code",
+        "WingetID": "Microsoft.VisualStudioCode",
+        "Aliases": ["VSCode", "VS Code", "Code"]
+    },
+    {
+        "ApplicationName": "Git",
+        "WingetID": "Git.Git",
+        "Aliases": ["Git for Windows"]
+    },
+    {
+        "ApplicationName": "WinRAR",
+        "WingetID": "RARLab.WinRAR",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Java",
+        "WingetID": "Oracle.JavaRuntimeEnvironment",
+        "Aliases": ["Java Runtime Environment", "JRE"]
+    },
+    {
+        "ApplicationName": "Python",
+        "WingetID": "Python.Python.3.12",
+        "Aliases": ["Python 3"]
+    },
+    {
+        "ApplicationName": "Node.js",
+        "WingetID": "OpenJS.NodeJS",
+        "Aliases": ["Node", "NodeJS"]
+    },
+    {
+        "ApplicationName": "Zoom",
+        "WingetID": "Zoom.Zoom",
+        "Aliases": ["Zoom Client", "Zoom Meetings"]
+    },
+    {
+        "ApplicationName": "Microsoft Teams",
+        "WingetID": "Microsoft.Teams",
+        "Aliases": ["Teams"]
+    },
+    {
+        "ApplicationName": "Slack",
+        "WingetID": "SlackTechnologies.Slack",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Discord",
+        "WingetID": "Discord.Discord",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Spotify",
+        "WingetID": "Spotify.Spotify",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Steam",
+        "WingetID": "Valve.Steam",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "OBS Studio",
+        "WingetID": "OBSProject.OBSStudio",
+        "Aliases": ["OBS"]
+    },
+    {
+        "ApplicationName": "GIMP",
+        "WingetID": "GIMP.GIMP",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Audacity",
+        "WingetID": "Audacity.Audacity",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "FileZilla",
+        "WingetID": "TimKosse.FileZilla.Client",
+        "Aliases": ["FileZilla Client"]
+    },
+    {
+        "ApplicationName": "PuTTY",
+        "WingetID": "PuTTY.PuTTY",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "WinSCP",
+        "WingetID": "WinSCP.WinSCP",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "VirtualBox",
+        "WingetID": "Oracle.VirtualBox",
+        "Aliases": ["Oracle VirtualBox"]
+    },
+    {
+        "ApplicationName": "VMware Workstation",
+        "WingetID": "VMware.WorkstationPlayer",
+        "Aliases": ["VMware Player", "VMware Workstation Player"]
+    },
+    {
+        "ApplicationName": "Docker Desktop",
+        "WingetID": "Docker.DockerDesktop",
+        "Aliases": ["Docker"]
+    },
+    {
+        "ApplicationName": "Postman",
+        "WingetID": "Postman.Postman",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Wireshark",
+        "WingetID": "WiresharkFoundation.Wireshark",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "TeamViewer",
+        "WingetID": "TeamViewer.TeamViewer",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "AnyDesk",
+        "WingetID": "AnyDeskSoftwareGmbH.AnyDesk",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "HandBrake",
+        "WingetID": "HandBrake.HandBrake",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Blender",
+        "WingetID": "BlenderFoundation.Blender",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Inkscape",
+        "WingetID": "Inkscape.Inkscape",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "LibreOffice",
+        "WingetID": "TheDocumentFoundation.LibreOffice",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Thunderbird",
+        "WingetID": "Mozilla.Thunderbird",
+        "Aliases": ["Mozilla Thunderbird"]
+    },
+    {
+        "ApplicationName": "Brave Browser",
+        "WingetID": "Brave.Brave",
+        "Aliases": ["Brave"]
+    },
+    {
+        "ApplicationName": "Opera",
+        "WingetID": "Opera.Opera",
+        "Aliases": ["Opera Browser"]
+    },
+    {
+        "ApplicationName": "Tor Browser",
+        "WingetID": "TorProject.TorBrowser",
+        "Aliases": ["Tor"]
+    },
+    {
+        "ApplicationName": "iTunes",
+        "WingetID": "Apple.iTunes",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "QuickTime",
+        "WingetID": "Apple.QuickTime",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Dropbox",
+        "WingetID": "Dropbox.Dropbox",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Google Drive",
+        "WingetID": "Google.GoogleDrive",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "OneDrive",
+        "WingetID": "Microsoft.OneDrive",
+        "Aliases": ["Microsoft OneDrive"]
+    },
+    {
+        "ApplicationName": "CCleaner",
+        "WingetID": "Piriform.CCleaner",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Malwarebytes",
+        "WingetID": "Malwarebytes.Malwarebytes",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Avast",
+        "WingetID": "AVAST.AVAST",
+        "Aliases": ["Avast Antivirus", "Avast Free Antivirus"]
+    },
+    {
+        "ApplicationName": "AVG",
+        "WingetID": "AVG.AntiVirusFree",
+        "Aliases": ["AVG Antivirus", "AVG Free"]
+    },
+    {
+        "ApplicationName": "KeePass",
+        "WingetID": "DominikReichl.KeePass",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "1Password",
+        "WingetID": "AgileBits.1Password",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "LastPass",
+        "WingetID": "LogMeIn.LastPass",
+        "Aliases": []
+    },
+    {
+        "ApplicationName": "Bitwarden",
+        "WingetID": "Bitwarden.Bitwarden",
+        "Aliases": []
+    }
+]
